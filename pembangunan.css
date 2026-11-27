@@ -1,0 +1,345 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-size: cover;
+      height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+   background-image: url(backgroundpink.jpg);
+
+}
+
+/* style header */
+.header{
+    background-color: beige;
+    padding: 20px;
+    text-align: center;
+}
+
+/*style untuk navigator menu*/
+.topnav{
+    background-color: rgb(209, 114, 152);
+    /* jangan overflow disni */
+}
+
+.navbar{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.navbar li a{
+    display: block;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navbar li a:hover,
+.dropdown:hover .dropbtn{
+    background-color: rgb(159, 42, 97);
+}
+.header {
+  width: 100%;
+  max-height: 400px;
+  overflow: hidden;
+  object-fit: cover;
+}
+
+.footer{
+    background-color: #c08eae;
+    padding: 10px;
+    text-align: center;
+}
+
+.ciao{
+    text-align: center;
+    background-color: #ffcaec;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+li{
+    float: left;
+}
+
+
+li a, .dropbtn{
+    display: inline-block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+
+li a:hover , .dropdown:hover ,.dropbtn{
+    background-color: rgb(159, 42, 97);
+    color: azure;
+}
+
+
+li.dropdown{
+    display: inline-block;
+}
+
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: rgb(98, 0, 59);
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgb(69, 44, 7);
+    z-index: 1;
+}
+
+
+.dropdown-content a{
+    color: rgb(155, 0, 106);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+
+.dropdown-content a:hover{
+    background: rgb(164, 101, 150);
+}
+
+
+.dropdown:hover .dropdown-content{
+    display: inline-block;
+}
+
+
+li a, .dropbtn {
+    display: inline-block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover,
+.dropdown:hover .dropbtn {
+    background-color: rgb(159, 42, 97);
+    color: azure;
+}
+
+li.dropdown {
+    position: relative;         /* patokan posisi dropdown */
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;                  /* muncul pas di bawah tombol */
+    left: 0;
+    background-color: rgb(98, 0, 59);
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgb(69, 44, 7);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: azure;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;             /* item turun ke bawah */
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background: rgb(164, 101, 150);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.container {
+    display: flex;
+    justify-content: flex-start; 
+    margin: 20px 0px 20px 20px;
+}
+
+.kotak5 {
+    background-color: #ffc0cb; 
+    width: 600px;
+    border: 3px solid #660033;
+    border-radius: 15px;         
+    height: 400px;        
+    padding: 30px;             
+    margin-left: 300px;
+    display: flex;             
+    flex-direction: column;   
+    align-items: center;       
+    text-align: center;       
+}
+
+.paragra {
+    text-align: justify;      
+    font-size: 20px;
+    line-height: 1.6;          
+    margin: 0 20px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;  
+}
+
+.photos{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    gap:5px;
+}
+
+.pembangunankonves img{
+    display:flex;
+    width: 200px;
+    border-radius: 50px;
+    gap: 5px;
+}
+
+
+.containerr {
+    display: flex;
+    justify-content: flex-start; 
+    margin: 20px 0px 20px 20px;
+}
+
+.kotak55 {
+    background-color: #ffc0cb; 
+    width: 900px;
+    border: 3px solid #660033;
+    border-radius: 15px;
+                
+    height: 400px;        
+    padding: 30px;             
+    margin-left: 160px;
+    display: flex;             
+    flex-direction: column;   
+    align-items: center;       
+    text-align: center;       
+}
+
+.paragra {
+    text-align: justify;      
+    font-size: 20px;
+    line-height: 1.6;          
+    margin: 0 20px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;  
+}
+
+.kotak55{
+transition: all 0.4s ease-in-out
+}
+
+.kotak55:hover {
+transform: scale(1.02);
+box-shadow: 0px 0px 15px 5px (color);
+}
+
+.photos{
+transition: all 0.4s ease-in-out
+}
+
+.photos:hover {
+transform: scale(1.02);
+box-shadow: 0px 0px 15px 5px (color);
+}
+
+.kotak5{
+transition: all 0.4s ease-in-out
+}
+
+.kotak5:hover {
+transform: scale(1.02);
+box-shadow: 0px 0px 15px 5px (color);
+}
+
+.togetherer {
+    display: flex;
+    justify-content: flex-start; 
+    margin: 20px 0px 20px 20px;
+}
+
+.kotak212 {
+    background-color: #ffc0cb; 
+    width: 500px;
+    border: 3px solid #660033;
+    border-radius: 15px;
+      line-height: 1.6;          
+    height: 550px;        
+    padding: 30px;             
+    text-align:justify;
+    display: flex;             
+    flex-direction: column;   
+    align-items: center;       
+    text-align: center;       
+}
+
+.kotak212 img {
+    width: 130px;              
+    height: 130px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 15px;       
+}
+
+.sdg-title12 {
+    font-size: 24px;
+    color: #002b49;        
+    margin-bottom: 15px;       
+    font-family: 'Lucida Sans', sans-serif;
+}
+
+.parf {
+    text-align: justify;      
+    font-size: 15px;
+    line-height: 1.6;          
+    margin: 0 20px;   
+}
+
+.sdgs-rowsss {
+    display: flex;
+    justify-content: center; 
+    gap: 5px;               
+    flex-wrap: wrap;         
+    margin: 20px;
+}
+
+.kotak212{
+transition: all 0.4s ease-in-out
+}
+
+.kotak212:hover {
+transform: scale(1.02);
+box-shadow: 0px 0px 15px 5px (color);
+}
+
+.ols{
+ text-align: justify;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.kotak65 {
+    background-color: #ffc0cb; 
+    width: 600px;
+    border: 3px solid #660033;
+    border-radius: 15px;         
+    height: 400px;        
+    padding: 30px;             
+    margin-left: 300px;
+    display: flex;             
+    flex-direction: column;   
+    align-items: center;       
+    text-align: center;       
+}
